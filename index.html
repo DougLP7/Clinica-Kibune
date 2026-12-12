@@ -282,6 +282,18 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </div>
 
 <script>
+  /* Rede do Google Ads (Pesquisa Google x Parceiros de pesquisa).
+     Vem do sufixo do URL final configurado no Google Ads: rede={network} */
+  var LP_REDE = (function(){
+    var M = {g:'Pesquisa Google', s:'Parceiros de pesquisa', a:'Parceiros de pesquisa (AI Max)', d:'Rede de Display', ytv:'YouTube', vp:'Parceiros de vídeo', x:'Várias redes (Performance Max)', gtv:'Google TV', u:'Shopping'};
+    var v = '';
+    try { var q = new URLSearchParams(location.search); v = q.get('rede') || q.get('network') || ''; } catch(e){}
+    try { if (v) { sessionStorage.setItem('lp_rede', v); } else { v = sessionStorage.getItem('lp_rede') || ''; } } catch(e){}
+    v = String(v).trim();
+    return v ? (M[v.toLowerCase()] || v) : '';
+  })();
+  function comRede(txt){ txt = txt || ''; return LP_REDE ? (txt ? txt + ' · ' + LP_REDE : LP_REDE) : txt; }
+
 /* ======================= CONFIGURAÇÃO ======================= */
 // Cole aqui a URL do Web App do Google Apps Script (veja o arquivo Code.gs)
 const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbz8P0LjptbxN58Z5SWC-DPGlmRWjy5LGNpodMYIRWd-vAg-YmkhpQU8QqJI5dBxMAyvUA/exec";
@@ -337,7 +349,8 @@ async function submitForm() {
     const dados = new FormData();
     dados.append('nome', nome);
     dados.append('whatsapp', fone);
-    dados.append('origem', 'LP Kibune Implantes');
+    dados.append('origem', comRede('LP Kibune Implantes'));
+    dados.append('rede', LP_REDE);
 
     await fetch(APPS_SCRIPT_URL, {
       method: 'POST',
