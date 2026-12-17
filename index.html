@@ -46,6 +46,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <div style="width: 100%; background: #0E0E0E; color: #F2F0E8; font-family: Outfit, system-ui, sans-serif;">
 
+  <div style="width: 100%; background: #C61028; color: #fff; text-align: center; padding: 9px 16px; font-size: 13px; font-weight: 600; letter-spacing: 0.02em;">Não aceitamos convênio/plano de saúde SUS — atendimento 100% particular</div>
+
   <header style="display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; padding: 18px clamp(20px, 4vw, 56px); background: #0E0E0E; position: sticky; top: 0; z-index: 40; border-bottom: 1px solid #262626;">
     <img src="assets/lockup-light.png" alt="kibune odontologia" style="height: 54px; width: 126px">
   </header>
@@ -55,16 +57,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div style="position: absolute; inset: 0; background: var(--kb-hero-overlay); pointer-events: none;"></div>
     <div style="position: relative; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(400px, 100%), 1fr)); gap: clamp(32px, 4vw, 72px); padding: clamp(48px, 6vw, 104px) clamp(20px, 4vw, 56px); max-width: 1400px; margin: 0 auto; align-items: center;">
       <div style="display: flex; flex-direction: column; gap: 28px;">
-        <span style="font-size: 13px; letter-spacing: 0.24em; text-transform: uppercase; color: #C61028; font-weight: 600;">Implantes dentários</span>
-        <h1 style="margin: 0; font-size: clamp(40px, 5vw, 72px); line-height: 1.02; font-weight: 600; letter-spacing: -0.035em; text-wrap: pretty;">Volte a mastigar e a sorrir com dentes fixos no lugar</h1>
+        <span style="font-size: 13px; letter-spacing: 0.24em; text-transform: uppercase; color: #C61028; font-weight: 600;">Implantes Dentários</span>
+        <h1 style="margin: 0; font-size: clamp(40px, 5vw, 72px); line-height: 1.02; font-weight: 600; letter-spacing: -0.035em; text-wrap: pretty;">Implantes Dentários em Aracaju</h1>
+        <p style="margin: 0; font-size: clamp(20px, 1.8vw, 26px); line-height: 1.3; font-weight: 400; color: #F2F0E8;">Volte a mastigar e a sorrir com dentes fixos no lugar</p>
         <div style="width: 84px; height: 4px; background: #C61028;"></div>
-        <p style="margin: 0; font-size: clamp(18px, 1.5vw, 22px); line-height: 1.55; font-weight: 300; color: #C9C3B8; max-width: 46ch; text-wrap: pretty;">Implantes e protocolos planejados caso a caso pelo Dr. Pedro Kibune, com avaliação sem pressa e cada etapa explicada na tela antes de qualquer decisão.</p>
+        <p style="margin: 0; font-size: clamp(18px, 1.5vw, 22px); line-height: 1.55; font-weight: 300; color: #C9C3B8; max-width: 46ch; text-wrap: pretty;">Implantes dentários planejados caso a caso pelo Dr. Pedro Kibune, com avaliação sem pressa e cada etapa explicada na tela antes de qualquer decisão.</p>
         <div style="display: flex; flex-direction: column; gap: 12px; align-items: flex-start;">
           <span style="position: relative; display: inline-flex; padding: 2px; overflow: hidden; isolation: isolate; border-radius: 999px; background: rgba(255,255,255,0.06);">
             <span aria-hidden="true" style="position: absolute; left: 50%; top: 50%; width: 320%; aspect-ratio: 1; translate: -50% -50%; background: conic-gradient(from 0deg, rgba(0,0,0,0) 0 66%, #FF6274 86%, rgba(0,0,0,0) 100%); animation: kbTrace 3.4s linear infinite; z-index: 0; pointer-events: none;"></span>
             <button type="button" onclick="openForm()" onmouseenter="this.style.background='#E01532'" onmouseleave="this.style.background='#C61028'" style="position: relative; z-index: 1; background: #C61028; color: #fff; font-size: clamp(18px, 1.5vw, 21px); font-weight: 500; padding: 22px 34px; line-height: 1.15; border: none; font-family: inherit; cursor: pointer; text-align: left; border-radius: 999px;">Quero transformar o meu sorriso</button>
           </span>
-          <span style="font-size: 15px; font-weight: 300; color: #8E887E;">Atendimento humano pelo WhatsApp • Sem pressa, do primeiro contato ao último ajuste</span>
+          <span style="font-size: 15px; font-weight: 300; color: #8E887E;">Atendimento particular. Tratamentos planejados individualmente, com opções de pagamento.</span>
         </div>
       </div>
       <div style="display: flex; flex-direction: column; align-items: center; gap: 14px; justify-self: center; width: 100%; max-width: 340px;">
@@ -73,7 +76,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <video id="video-2" src="assets/video-2.mp4" controls playsinline preload="metadata" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: none;"></video>
         </div>
         <div style="display: flex; gap: 10px;">
-          <button type="button" id="tab-1" class="kb-tab active" onclick="pickVideo(1)">Protocolo</button>
+          <button type="button" id="tab-1" class="kb-tab active" onclick="pickVideo(1)">Avaliação</button>
           <button type="button" id="tab-2" class="kb-tab" onclick="pickVideo(2)">Implantes</button>
         </div>
       </div>
@@ -104,43 +107,43 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div style="display: flex; flex-direction: column; gap: 14px; background: rgba(12,12,12,0.72); padding: 16px;">
           <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: #0E0E0E; border: 1px solid #333029;">
             <figure style="margin: 0; position: relative;">
-              <img src="assets/ba1-antes.jpg" alt="Antes do protocolo duplo" style="width: 100%; height: 230px; object-fit: cover;">
+              <img src="assets/ba1-antes.jpg" alt="Antes da reabilitação com implantes" style="width: 100%; height: 230px; object-fit: cover;">
               <span style="position: absolute; left: 0; top: 0; background: #0E0E0E; color: #F2F0E8; font-size: 11px; font-weight: 600; letter-spacing: 0.2em; padding: 7px 11px;">ANTES</span>
             </figure>
             <figure style="margin: 0; position: relative;">
-              <img src="assets/ba1-depois.jpg" alt="Depois do protocolo duplo" style="width: 100%; height: 230px; object-fit: cover;">
+              <img src="assets/ba1-depois.jpg" alt="Depois da reabilitação com implantes" style="width: 100%; height: 230px; object-fit: cover;">
               <span style="position: absolute; left: 0; top: 0; background: #C61028; color: #fff; font-size: 11px; font-weight: 600; letter-spacing: 0.2em; padding: 7px 11px;">DEPOIS</span>
             </figure>
           </div>
-          <h3 style="margin: 0; font-size: 21px; font-weight: 600; letter-spacing: -0.01em;">Protocolo duplo — Cremildes</h3>
+          <h3 style="margin: 0; font-size: 21px; font-weight: 600; letter-spacing: -0.01em;">Reabilitação completa — Cremildes</h3>
           <p style="margin: 0; font-size: 17px; font-weight: 300; color: #A8A29A;">Arcadas superior e inferior reabilitadas sobre implantes.</p>
         </div>
         <div style="display: flex; flex-direction: column; gap: 14px; background: rgba(12,12,12,0.72); padding: 16px;">
           <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: #0E0E0E; border: 1px solid #333029;">
             <figure style="margin: 0; position: relative;">
-              <img src="assets/ba3-antes.jpg" alt="Antes do protocolo superior" style="width: 100%; height: 230px; object-fit: cover;">
+              <img src="assets/ba3-antes.jpg" alt="Antes da reabilitação superior com implantes" style="width: 100%; height: 230px; object-fit: cover;">
               <span style="position: absolute; left: 0; top: 0; background: #0E0E0E; color: #F2F0E8; font-size: 11px; font-weight: 600; letter-spacing: 0.2em; padding: 7px 11px;">ANTES</span>
             </figure>
             <figure style="margin: 0; position: relative;">
-              <img src="assets/ba3-depois.jpg" alt="Depois do protocolo superior" style="width: 100%; height: 230px; object-fit: cover;">
+              <img src="assets/ba3-depois.jpg" alt="Depois da reabilitação superior com implantes" style="width: 100%; height: 230px; object-fit: cover;">
               <span style="position: absolute; left: 0; top: 0; background: #C61028; color: #fff; font-size: 11px; font-weight: 600; letter-spacing: 0.2em; padding: 7px 11px;">DEPOIS</span>
             </figure>
           </div>
-          <h3 style="margin: 0; font-size: 21px; font-weight: 600; letter-spacing: -0.01em;">Protocolo superior — Ana Cleide</h3>
+          <h3 style="margin: 0; font-size: 21px; font-weight: 600; letter-spacing: -0.01em;">Reabilitação superior — Ana Cleide</h3>
           <p style="margin: 0; font-size: 17px; font-weight: 300; color: #A8A29A;">Arcada superior fixa sobre implantes, mantendo os dentes inferiores.</p>
         </div>
         <div style="display: flex; flex-direction: column; gap: 14px; background: rgba(12,12,12,0.72); padding: 16px;">
           <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: #0E0E0E; border: 1px solid #333029;">
             <figure style="margin: 0; position: relative;">
-              <img src="assets/ba2-antes.jpg" alt="Antes do protocolo duplo" style="width: 100%; height: 230px; object-fit: cover;">
+              <img src="assets/ba2-antes.jpg" alt="Antes da reabilitação com implantes" style="width: 100%; height: 230px; object-fit: cover;">
               <span style="position: absolute; left: 0; top: 0; background: #0E0E0E; color: #F2F0E8; font-size: 11px; font-weight: 600; letter-spacing: 0.2em; padding: 7px 11px;">ANTES</span>
             </figure>
             <figure style="margin: 0; position: relative;">
-              <img src="assets/ba2-depois.jpg" alt="Depois do protocolo duplo" style="width: 100%; height: 230px; object-fit: cover;">
+              <img src="assets/ba2-depois.jpg" alt="Depois da reabilitação com implantes" style="width: 100%; height: 230px; object-fit: cover;">
               <span style="position: absolute; left: 0; top: 0; background: #C61028; color: #fff; font-size: 11px; font-weight: 600; letter-spacing: 0.2em; padding: 7px 11px;">DEPOIS</span>
             </figure>
           </div>
-          <h3 style="margin: 0; font-size: 21px; font-weight: 600; letter-spacing: -0.01em;">Protocolo duplo</h3>
+          <h3 style="margin: 0; font-size: 21px; font-weight: 600; letter-spacing: -0.01em;">Reabilitação completa</h3>
           <p style="margin: 0; font-size: 17px; font-weight: 300; color: #A8A29A;">Perda dentária avançada resolvida com implantes nas duas arcadas.</p>
         </div>
         <div style="display: flex; flex-direction: column; gap: 14px; background: rgba(12,12,12,0.72); padding: 16px;">
@@ -235,9 +238,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div style="display: flex; flex-direction: column; gap: 14px; padding-top: 24px; border-top: 1px solid #2E2E2E;">
           <div style="display: flex; align-items: center; gap: 12px;">
             <img src="assets/mark-arc.png" alt="" style="height: 16px; width: auto; flex: none;">
-            <h3 style="margin: 0; font-size: 22px; font-weight: 600; letter-spacing: -0.015em;">Prótese do Tipo Protocolo</h3>
+            <h3 style="margin: 0; font-size: 22px; font-weight: 600; letter-spacing: -0.015em;">Prótese Fixa de Múltiplos Implantes</h3>
           </div>
-          <p style="margin: 0; font-size: 17px; line-height: 1.65; font-weight: 300; color: #A8A29A; max-width: 44ch; text-wrap: pretty;">Livre-se da dentadura e dê um basta na sua insegurança para sorrir e mastigar. Com a protocolo, o seu sorriso volta a ser completo, firme e confiante como você precisa para aproveitar a vida.</p>
+          <p style="margin: 0; font-size: 17px; line-height: 1.65; font-weight: 300; color: #A8A29A; max-width: 44ch; text-wrap: pretty;">Livre-se da dentadura e dê um basta na sua insegurança para sorrir e mastigar. Com a prótese fixa de múltiplos implantes, o seu sorriso volta a ser completo, firme e confiante como você precisa para aproveitar a vida.</p>
         </div>
       </div>
     </div>
